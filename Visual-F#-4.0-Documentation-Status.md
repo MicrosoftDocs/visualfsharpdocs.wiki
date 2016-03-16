@@ -24,5 +24,11 @@ Not started | List.compareWith | [Link](https://github.com/Microsoft/visualfshar
 Not started | Array.contains | [Link](https://github.com/Microsoft/visualfsharp/commit/e8ac90ab9f0aba2ce235c75e6327830577c6d95b) | TBD | TBD | TBD
 Not started | List.contains | [Link](https://github.com/Microsoft/visualfsharp/commit/e8ac90ab9f0aba2ce235c75e6327830577c6d95b) | TBD | TBD | TBD
 Not started | Seq.contains | [Link](https://github.com/Microsoft/visualfsharp/commit/e8ac90ab9f0aba2ce235c75e6327830577c6d95b) | TBD | TBD | TBD
+Not started | Array.countBy | [Link](https://github.com/Microsoft/visualfsharp/commit/321dcde0fd686491d07d03f96d770d07a57f40cf) | TBD | TBD | TBD
+Not started | List.countBy | [Link](https://github.com/Microsoft/visualfsharp/commit/321dcde0fd686491d07d03f96d770d07a57f40cf) | TBD | TBD | TBD
+Not started | Array.distinct | [Link](https://github.com/Microsoft/visualfsharp/commit/bd6ac78c1378d5f565b86691f1e54f99e7339b4b) | TBD | TBD | TBD
+Not started | List.distinct | [Link](https://github.com/Microsoft/visualfsharp/commit/bd6ac78c1378d5f565b86691f1e54f99e7339b4b) | TBD | TBD | TBD
+Not started | Array.distinctBy | [Link](https://github.com/Microsoft/visualfsharp/commit/bd6ac78c1378d5f565b86691f1e54f99e7339b4b) | TBD | TBD | TBD
+Not started | List.distinctBy | [Link](https://github.com/Microsoft/visualfsharp/commit/bd6ac78c1378d5f565b86691f1e54f99e7339b4b) | TBD | TBD | TBD
 
 
