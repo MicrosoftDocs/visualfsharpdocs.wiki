@@ -8,66 +8,66 @@ What needs to be written to document Visual F# 4.0?
 * [Specs](https://github.com/fsharp/FSharpLangDesign/tree/master/FSharp-4.0)
 
 ## Language Changes
-Status | Change | Change Issue (visualfsharp) | Doc Issue (visualfsharpdocs) | Pages to Create + Change | Assigned To
---- | --- | --- | --- | --- | ---
-Not started | TBD | TBD | TBD | TBD | TBD 
+Status | Change | Change Issue (visualfsharp) | Pages to Create + Change | Assigned To
+--- | --- | --- | --- | --- 
+Not started | TBD | TBD | TBD | TBD 
  
 
 ## API Changes
-Status | Change | Change Issue (visualfsharp) | Doc Issue (visualfsharpdocs) | Pages to Create + Change | Assigned To
---- | --- | --- | --- | --- | ---
-Not started | Array.chunkBySize | [Link](https://github.com/Microsoft/visualfsharp/pull/261) | TBD | TBD | TBD
-Not started | List.chunkBySize | [Link](https://github.com/Microsoft/visualfsharp/pull/261) | TBD | TBD | TBD
-Not started | Seq.chunkBySize | [Link](https://github.com/Microsoft/visualfsharp/pull/261) | TBD | TBD | TBD
-Not started | Array.compareWith | [Link](https://github.com/Microsoft/visualfsharp/commit/befea5b6c8182ba054831a6155a101df97e70c27) | TBD | TBD | TBD
-Not started | List.compareWith | [Link](https://github.com/Microsoft/visualfsharp/commit/befea5b6c8182ba054831a6155a101df97e70c27) | TBD | TBD | TBD
-Not started | Array.contains | [Link](https://github.com/Microsoft/visualfsharp/commit/e8ac90ab9f0aba2ce235c75e6327830577c6d95b) | TBD | TBD | TBD
-Not started | List.contains | [Link](https://github.com/Microsoft/visualfsharp/commit/e8ac90ab9f0aba2ce235c75e6327830577c6d95b) | TBD | TBD | TBD
-Not started | Seq.contains | [Link](https://github.com/Microsoft/visualfsharp/commit/e8ac90ab9f0aba2ce235c75e6327830577c6d95b) | TBD | TBD | TBD
-Not started | Array.countBy | [Link](https://github.com/Microsoft/visualfsharp/commit/321dcde0fd686491d07d03f96d770d07a57f40cf) | TBD | TBD | TBD
-Not started | List.countBy | [Link](https://github.com/Microsoft/visualfsharp/commit/321dcde0fd686491d07d03f96d770d07a57f40cf) | TBD | TBD | TBD
-Not started | Array.distinct | [Link](https://github.com/Microsoft/visualfsharp/commit/bd6ac78c1378d5f565b86691f1e54f99e7339b4b) | TBD | TBD | TBD
-Not started | List.distinct | [Link](https://github.com/Microsoft/visualfsharp/commit/bd6ac78c1378d5f565b86691f1e54f99e7339b4b) | TBD | TBD | TBD
-Not started | Array.distinctBy | [Link](https://github.com/Microsoft/visualfsharp/commit/bd6ac78c1378d5f565b86691f1e54f99e7339b4b) | TBD | TBD | TBD
-Not started | List.distinctBy | [Link](https://github.com/Microsoft/visualfsharp/commit/bd6ac78c1378d5f565b86691f1e54f99e7339b4b) | TBD | TBD | TBD
-Not started | Array.exactlyOne | [Link](https://github.com/Microsoft/visualfsharp/commit/cc2834df2244bf973d9c60eb1977809f141ac621) | TBD | TBD | TBD
-Not started | List.exactlyOne | [Link](https://github.com/Microsoft/visualfsharp/commit/cc2834df2244bf973d9c60eb1977809f141ac621) | TBD | TBD | TBD
-Not started | Array.except | [Link](https://github.com/Microsoft/visualfsharp/pull/253) | TBD | TBD | TBD
-Not started | List.except | [Link](https://github.com/Microsoft/visualfsharp/pull/253) | TBD | TBD | TBD
-Not started | Seq.except | [Link](https://github.com/Microsoft/visualfsharp/pull/253) | TBD | TBD | TBD
-Not started | Array.findBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD | TBD
-Not started | List.findBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD | TBD
-Not started | Seq.findBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD | TBD
-Not started | Array.findIndexBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD | TBD
-Not started | List.findIndexBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD | TBD
-Not started | Seq.findIndexBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD | TBD
-Not started | Array.tryFindBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD | TBD
-Not started | List.tryFindBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD | TBD
-Not started | Seq.tryFindBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD | TBD
-Not started | Array.tryFindIndexBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD | TBD
-Not started | List.tryFindIndexBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD | TBD
-Not started | Seq.tryFindIndexBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD | TBD
-Not started | Seq.fold2 | [Link](https://github.com/Microsoft/visualfsharp/commit/15f04de4e08ec8484938b3a853063cd0ab04e9fc) | TBD | TBD | TBD
-Not started | Seq.foldBack | [Link](https://github.com/Microsoft/visualfsharp/commit/91c644d26c6a82e8d10d93f345be891738070c8c) | TBD | TBD | TBD
-Not started | Seq.foldBack2 | [Link](https://github.com/Microsoft/visualfsharp/commit/91c644d26c6a82e8d10d93f345be891738070c8c) | TBD | TBD | TBD
-Not started | Array.groupBy | [Link](https://github.com/Microsoft/visualfsharp/commit/dc83c2c0d32f81731f87bd3b6970843c625ee9cb) | TBD | TBD | TBD
-Not started | List.groupBy | [Link](https://github.com/Microsoft/visualfsharp/commit/dc83c2c0d32f81731f87bd3b6970843c625ee9cb) | TBD | TBD | TBD
-Not started | Array.head | [Link](https://github.com/Microsoft/visualfsharp/commit/f197816d535ccc8608118b00e2cbb1c48d9c387f) | TBD | TBD | TBD
-Not started | Array.indexed | [Link](https://github.com/Microsoft/visualfsharp/commit/9ceff4c86f830234348447a70577b5c6323ad9bb) | TBD | TBD | TBD
-Not started | List.indexed | [Link](https://github.com/Microsoft/visualfsharp/commit/9ceff4c86f830234348447a70577b5c6323ad9bb) | TBD | TBD | TBD
-Not started | Seq.indexed | [Link](https://github.com/Microsoft/visualfsharp/commit/9ceff4c86f830234348447a70577b5c6323ad9bb) | TBD | TBD | TBD
-Not started | Array.item | [Link](https://github.com/Microsoft/visualfsharp/commit/f028ee4a27b8e0d03b03d3e85caf6a94d8a350a9) | TBD | TBD | TBD
-Not started | List.item | [Link](https://github.com/Microsoft/visualfsharp/commit/f028ee4a27b8e0d03b03d3e85caf6a94d8a350a9) | TBD | TBD | TBD
-Not started | Seq.item | [Link](https://github.com/Microsoft/visualfsharp/commit/f028ee4a27b8e0d03b03d3e85caf6a94d8a350a9) | TBD | TBD | TBD
-Not started | Seq.iteri2 | [Link](https://github.com/Microsoft/visualfsharp/commit/d7bcad775cebd660f433c20acdebdd0a6428e635) | TBD | TBD | TBD
-Not started | Array.last | [Link](https://github.com/Microsoft/visualfsharp/commit/70146cf9d6f225504553c342ca782724ea27f023) | TBD | TBD | TBD
-Not started | List.last | [Link](https://github.com/Microsoft/visualfsharp/commit/70146cf9d6f225504553c342ca782724ea27f023) | TBD | TBD | TBD
-Not started | Array.map3 | [Link](https://github.com/Microsoft/visualfsharp/commit/e36641b5c6fbf9b711d45170eba893afbc9d8721) | TBD | TBD | TBD
-Not started | Seq.map3 | [Link](https://github.com/Microsoft/visualfsharp/commit/e36641b5c6fbf9b711d45170eba893afbc9d8721) | TBD | TBD | TBD
-Not started | Array.mapFold | [Link](https://github.com/Microsoft/visualfsharp/commit/45d622c1239d7d0a0638346975f48267eb19f203) | TBD | TBD | TBD
-Not started | List.mapFold | [Link](https://github.com/Microsoft/visualfsharp/commit/45d622c1239d7d0a0638346975f48267eb19f203) | TBD | TBD | TBD
-Not started | Seq.mapFold | [Link](https://github.com/Microsoft/visualfsharp/commit/45d622c1239d7d0a0638346975f48267eb19f203) | TBD | TBD | TBD
-Not started | Array.mapFoldBack | [Link](https://github.com/Microsoft/visualfsharp/commit/45d622c1239d7d0a0638346975f48267eb19f203) | TBD | TBD | TBD
-Not started | List.mapFoldBack | [Link](https://github.com/Microsoft/visualfsharp/commit/45d622c1239d7d0a0638346975f48267eb19f203) | TBD | TBD | TBD
-Not started | Seq.mapFoldBack | [Link](https://github.com/Microsoft/visualfsharp/commit/45d622c1239d7d0a0638346975f48267eb19f203) | TBD | TBD | TBD
-Not started | Seq.mapi2 | [Link](https://github.com/Microsoft/visualfsharp/commit/3a27cd8207bbc22be275ca54dec586b62d1c46d2) | TBD | TBD | TBD
+Status | Change | Change Issue (visualfsharp) | Pages to Create + Change | Assigned To
+--- | --- | --- | --- | --- 
+Not started | Array.chunkBySize | [Link](https://github.com/Microsoft/visualfsharp/pull/261) | TBD | TBD 
+Not started | List.chunkBySize | [Link](https://github.com/Microsoft/visualfsharp/pull/261) | TBD | TBD 
+Not started | Seq.chunkBySize | [Link](https://github.com/Microsoft/visualfsharp/pull/261) | TBD | TBD 
+Not started | Array.compareWith | [Link](https://github.com/Microsoft/visualfsharp/commit/befea5b6c8182ba054831a6155a101df97e70c27) | TBD | TBD 
+Not started | List.compareWith | [Link](https://github.com/Microsoft/visualfsharp/commit/befea5b6c8182ba054831a6155a101df97e70c27) | TBD | TBD 
+Not started | Array.contains | [Link](https://github.com/Microsoft/visualfsharp/commit/e8ac90ab9f0aba2ce235c75e6327830577c6d95b) | TBD | TBD 
+Not started | List.contains | [Link](https://github.com/Microsoft/visualfsharp/commit/e8ac90ab9f0aba2ce235c75e6327830577c6d95b) | TBD | TBD
+Not started | Seq.contains | [Link](https://github.com/Microsoft/visualfsharp/commit/e8ac90ab9f0aba2ce235c75e6327830577c6d95b) | TBD | TBD 
+Not started | Array.countBy | [Link](https://github.com/Microsoft/visualfsharp/commit/321dcde0fd686491d07d03f96d770d07a57f40cf) | TBD | TBD 
+Not started | List.countBy | [Link](https://github.com/Microsoft/visualfsharp/commit/321dcde0fd686491d07d03f96d770d07a57f40cf) | TBD | TBD 
+Not started | Array.distinct | [Link](https://github.com/Microsoft/visualfsharp/commit/bd6ac78c1378d5f565b86691f1e54f99e7339b4b) | TBD | TBD 
+Not started | List.distinct | [Link](https://github.com/Microsoft/visualfsharp/commit/bd6ac78c1378d5f565b86691f1e54f99e7339b4b) | TBD | TBD 
+Not started | Array.distinctBy | [Link](https://github.com/Microsoft/visualfsharp/commit/bd6ac78c1378d5f565b86691f1e54f99e7339b4b) | TBD | TBD 
+Not started | List.distinctBy | [Link](https://github.com/Microsoft/visualfsharp/commit/bd6ac78c1378d5f565b86691f1e54f99e7339b4b) | TBD | TBD 
+Not started | Array.exactlyOne | [Link](https://github.com/Microsoft/visualfsharp/commit/cc2834df2244bf973d9c60eb1977809f141ac621) | TBD | TBD
+Not started | List.exactlyOne | [Link](https://github.com/Microsoft/visualfsharp/commit/cc2834df2244bf973d9c60eb1977809f141ac621) | TBD | TBD
+Not started | Array.except | [Link](https://github.com/Microsoft/visualfsharp/pull/253) | TBD | TBD 
+Not started | List.except | [Link](https://github.com/Microsoft/visualfsharp/pull/253) | TBD | TBD 
+Not started | Seq.except | [Link](https://github.com/Microsoft/visualfsharp/pull/253) | TBD | TBD 
+Not started | Array.findBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD 
+Not started | List.findBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD 
+Not started | Seq.findBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD 
+Not started | Array.findIndexBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD 
+Not started | List.findIndexBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD 
+Not started | Seq.findIndexBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD 
+Not started | Array.tryFindBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD 
+Not started | List.tryFindBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD 
+Not started | Seq.tryFindBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD 
+Not started | Array.tryFindIndexBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD 
+Not started | List.tryFindIndexBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD 
+Not started | Seq.tryFindIndexBack | [Link](https://github.com/Microsoft/visualfsharp/commit/4b52be7812360e6f562238d3c0e06576513dbeb9) | TBD | TBD 
+Not started | Seq.fold2 | [Link](https://github.com/Microsoft/visualfsharp/commit/15f04de4e08ec8484938b3a853063cd0ab04e9fc) | TBD | TBD 
+Not started | Seq.foldBack | [Link](https://github.com/Microsoft/visualfsharp/commit/91c644d26c6a82e8d10d93f345be891738070c8c) | TBD | TBD 
+Not started | Seq.foldBack2 | [Link](https://github.com/Microsoft/visualfsharp/commit/91c644d26c6a82e8d10d93f345be891738070c8c) | TBD | TBD 
+Not started | Array.groupBy | [Link](https://github.com/Microsoft/visualfsharp/commit/dc83c2c0d32f81731f87bd3b6970843c625ee9cb) | TBD | TBD 
+Not started | List.groupBy | [Link](https://github.com/Microsoft/visualfsharp/commit/dc83c2c0d32f81731f87bd3b6970843c625ee9cb) | TBD | TBD 
+Not started | Array.head | [Link](https://github.com/Microsoft/visualfsharp/commit/f197816d535ccc8608118b00e2cbb1c48d9c387f) | TBD | TBD 
+Not started | Array.indexed | [Link](https://github.com/Microsoft/visualfsharp/commit/9ceff4c86f830234348447a70577b5c6323ad9bb) | TBD | TBD 
+Not started | List.indexed | [Link](https://github.com/Microsoft/visualfsharp/commit/9ceff4c86f830234348447a70577b5c6323ad9bb) | TBD | TBD 
+Not started | Seq.indexed | [Link](https://github.com/Microsoft/visualfsharp/commit/9ceff4c86f830234348447a70577b5c6323ad9bb) | TBD | TBD 
+Not started | Array.item | [Link](https://github.com/Microsoft/visualfsharp/commit/f028ee4a27b8e0d03b03d3e85caf6a94d8a350a9) | TBD | TBD 
+Not started | List.item | [Link](https://github.com/Microsoft/visualfsharp/commit/f028ee4a27b8e0d03b03d3e85caf6a94d8a350a9) | TBD | TBD 
+Not started | Seq.item | [Link](https://github.com/Microsoft/visualfsharp/commit/f028ee4a27b8e0d03b03d3e85caf6a94d8a350a9) | TBD | TBD 
+Not started | Seq.iteri2 | [Link](https://github.com/Microsoft/visualfsharp/commit/d7bcad775cebd660f433c20acdebdd0a6428e635) | TBD | TBD 
+Not started | Array.last | [Link](https://github.com/Microsoft/visualfsharp/commit/70146cf9d6f225504553c342ca782724ea27f023) | TBD | TBD 
+Not started | List.last | [Link](https://github.com/Microsoft/visualfsharp/commit/70146cf9d6f225504553c342ca782724ea27f023) | TBD | TBD 
+Not started | Array.map3 | [Link](https://github.com/Microsoft/visualfsharp/commit/e36641b5c6fbf9b711d45170eba893afbc9d8721) | TBD | TBD 
+Not started | Seq.map3 | [Link](https://github.com/Microsoft/visualfsharp/commit/e36641b5c6fbf9b711d45170eba893afbc9d8721) | TBD | TBD 
+Not started | Array.mapFold | [Link](https://github.com/Microsoft/visualfsharp/commit/45d622c1239d7d0a0638346975f48267eb19f203) | TBD | TBD 
+Not started | List.mapFold | [Link](https://github.com/Microsoft/visualfsharp/commit/45d622c1239d7d0a0638346975f48267eb19f203) | TBD | TBD 
+Not started | Seq.mapFold | [Link](https://github.com/Microsoft/visualfsharp/commit/45d622c1239d7d0a0638346975f48267eb19f203) | TBD | TBD 
+Not started | Array.mapFoldBack | [Link](https://github.com/Microsoft/visualfsharp/commit/45d622c1239d7d0a0638346975f48267eb19f203) | TBD | TBD 
+Not started | List.mapFoldBack | [Link](https://github.com/Microsoft/visualfsharp/commit/45d622c1239d7d0a0638346975f48267eb19f203) | TBD | TBD 
+Not started | Seq.mapFoldBack | [Link](https://github.com/Microsoft/visualfsharp/commit/45d622c1239d7d0a0638346975f48267eb19f203) | TBD | TBD 
+Not started | Seq.mapi2 | [Link](https://github.com/Microsoft/visualfsharp/commit/3a27cd8207bbc22be275ca54dec586b62d1c46d2) | TBD | TBD 
