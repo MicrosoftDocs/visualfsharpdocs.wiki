@@ -120,3 +120,16 @@ Not started | Array.where | [Link](https://github.com/Microsoft/visualfsharp/com
 Not started | List.where | [Link](https://github.com/Microsoft/visualfsharp/commit/0fd67dbc1e7d6721a5ec60b72d3d7c37637622fe) | TBD | TBD
 Not started | Array.windowed | [Link](https://github.com/Microsoft/visualfsharp/commit/b1485299763ecb14c6099a0006c42d1cc49ef414) | TBD | TBD
 Not started | List.windowed | [Link](https://github.com/Microsoft/visualfsharp/commit/b1485299763ecb14c6099a0006c42d1cc49ef414) | TBD | TBD
+Not started | Option.filter | - | TBD | TBD
+Not started | Option.toObj | - | TBD | TBD
+Not started | Option.ofObj | - | TBD | TBD
+Not started | Option.toNullable | - | TBD | TBD
+Not started | Option.ofNullable | - | TBD | TBD
+Not started | String.filter | - | TBD | TBD
+Not started | Checked.int8 | - | TBD | TBD
+Not started | Checked.uint8 | - | TBD | TBD
+Not started | Async.AwaitTask (non-generic) | - | TBD | TBD
+Not started | WebClient.AsyncDownloadFile | - | TBD | TBD
+Not started | WebClient.AsyncDownloadData | - | TBD | TBD
+Not started | tryUnbox | - | TBD | TBD
+Not started | isNull | - | TBD | TBD
