@@ -11,6 +11,20 @@ What needs to be written to document Visual F# 4.0?
 Status | Change | Change Issue (visualfsharp) | Pages to Create + Change | Assigned To
 --- | --- | --- | --- | --- 
 Not started | Slicing support for lists | [Link](https://visualfsharp.codeplex.com/SourceControl/changeset/83106bf0f7d1984b8a52c4d2219f68faaba1693d) | TBD | TBD 
+Not started | `printfn` units of measure | [Link](https://github.com/fsharp/FSharpLangDesign/blob/master/FSharp-4.0/PrintfUnitsOfMeasureDesignAndSpec.md) | TBD | TBD
+Not started | Extension property initializers | [Link](https://github.com/fsharp/FSharpLangDesign/blob/master/FSharp-4.0/ExtensionPropertyInitializersDesignAndSpec.md) | TBD | TBD
+Not started | Non-null provided types | [Link](https://github.com/fsharp/FSharpLangDesign/blob/master/FSharp-4.0/NonNullProvidedTypesDesignAndSpec.md) | TBD | TBD
+Not started | Class names as functions | [Link](https://github.com/fsharp/FSharpLangDesign/blob/master/FSharp-4.0/ClassNamesAsFunctionsDesignAndSpec.md) | TBD | TBD
+Not started | Static parameters for provided methods | [Link](https://github.com/fsharp/FSharpLangDesign/blob/master/FSharp-4.0/StaticMethodArgumentsDesignAndSpec.md) | TBD | TBD
+Not started | Allow use of `FSharp.*` | [Link](https://github.com/fsharp/FSharpLangDesign/blob/master/FSharp-4.0/MicrosoftOptionalDesignAndSpec.md) | TBD | TBD
+Not started | Inherit from multiple interface instantiations | [Link](https://github.com/fsharp/FSharpLangDesign/blob/master/FSharp-4.0/MultiInterfaceInstantiationDesignAndSpec.md) | TBD | TBD
+Not started | Implicit quotation of arg expressions | [Link](https://github.com/fsharp/FSharpLangDesign/blob/master/FSharp-4.0/AutoQuotationDesignAndSpec.md) | TBD | TBD
+Not started | Extended `#if` grammar | [Link](https://github.com/fsharp/FSharpLangDesign/blob/master/FSharp-4.0/ExtendedIfGrammarDesignAndSpec.md) | TBD | TBD
+Not started | Automatically convert captured mutable locals into refs | [Link](https://fslang.uservoice.com/forums/245727-f-language/suggestions/6449416-automatically-convert-captured-mutable-locals-into) | TBD | TBD
+Not started | Rational exponents for units | [Link](https://fslang.uservoice.com/forums/245727-f-language/suggestions/6236793-allow-rational-units) | TBD | TBD
+Not started | Efficient, non-structural equality/comparison operators  | [Link](https://fslang.uservoice.com/forums/245727-f-language/suggestions/6098490-add-a-module-of-efficient-non-structural-equality) | TBD | TBD
+Not started | Support for multiple properties in `StructuredFormatDisplayAttribute`  | [Link](https://github.com/Microsoft/visualfsharp/pull/251) | TBD | TBD
+Not started | Support for consuming high-rank (>4) arrays  | - | TBD | TBD
  
 
 ## API Changes
