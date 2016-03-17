@@ -7,6 +7,14 @@ What needs to be written to document Visual F# 4.0?
 * [Status Wiki](https://github.com/Microsoft/visualfsharp/wiki/F%23-4.0-Status)
 * [Specs](https://github.com/fsharp/FSharpLangDesign/tree/master/FSharp-4.0)
 
+## Miscillaneous Changes
+Status | Change | Pages to Create + Change | Assigned To
+--- | --- | --- | ---
+Not started | Cross-platform, cross-.NET type providers | TBD | TBD
+Not started | .NET Core-specific F# documentation | TBD | TBD
+Not started | Make "Visual F# 4.0" show up in all the right places on MSDN version pickers, etc. | TBD | TBD
+
+
 ## Language Changes
 Status | Change | Change Issue (visualfsharp) | Pages to Create + Change | Assigned To
 --- | --- | --- | --- | --- 
