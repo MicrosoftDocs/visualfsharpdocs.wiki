@@ -1,10 +1,5 @@
 # Code Snippets
-Inline code snippets, coloring, language selector, and external codesnippets are now supported in OP.
-
-Example
-
-Click on Contribute to this topic link to see the content in MD:
-
+There are several ways in which you can embed code snippets in F# documentation pages.
 
 ## External code snippets
 
