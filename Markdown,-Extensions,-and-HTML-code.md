@@ -104,7 +104,7 @@ The preceding blockquote markdown text will render as:
 ![Section Definition](http://msdnuvstore.blob.core.windows.net/public/sectiondef.PNG)
 
 ## Code snippets
-See [Code snippets page](codesnippets.md).
+See [Code snippets page](Code-Snippets).
 
 ## Metadata
 See [Metadata page](metadata.md).
