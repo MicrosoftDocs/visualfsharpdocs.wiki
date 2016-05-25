@@ -49,7 +49,11 @@ DFM currently only supports following __`<language>`__ values to be able to retr
 # Tabbed code snippets
 This works for both inline and external code snippets. You can have multiple samples grouped together so the user can see them in different tabs. 
 
-Example:
+To get this:
+
+![Tabbed Code Snippet](http://msdnuvstore.blob.core.windows.net/public/SnippetRep.PNG)
+
+You will need to use code structured like this:
 
 ```markdown
 > [!div class="tabbedCodeSnippets"]
@@ -73,6 +77,3 @@ console.log('Event "' + event.subject + '"')
 });
 ```
 ```
-
-Will be rendered as:
-![Tabbed Code Snippet](http://msdnuvstore.blob.core.windows.net/public/SnippetRep.PNG)
