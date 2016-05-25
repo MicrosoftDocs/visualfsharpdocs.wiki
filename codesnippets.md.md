@@ -51,7 +51,7 @@ This works for both inline and external code snippets. You can have multiple sam
 
 Example:
 
-````markdown
+```markdown
 > [!div class="tabbedCodeSnippets"]
 ```cs
 var outlookClient = await CreateOutlookClientAsync("Calendar");
@@ -72,8 +72,7 @@ console.log('Event "' + event.subject + '"')
     console.log(error);
 });
 ```
-````
+```
 
 Will be rendered as:
-
 ![Tabbed Code Snippet](http://msdnuvstore.blob.core.windows.net/public/SnippetRep.PNG)
