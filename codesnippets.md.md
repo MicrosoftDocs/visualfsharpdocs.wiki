@@ -57,7 +57,7 @@ You will need to use code structured like this:
 
 ```markdown
 > [!div class="tabbedCodeSnippets"]
-```cs
+    ```cs
 var outlookClient = await CreateOutlookClientAsync("Calendar");
 var events = await outlookClient.Me.Events
   .Take(10)
@@ -66,8 +66,8 @@ foreach(var calendarEvent in events.CurrentPage)
 {
   System.Diagnostics.Debug.WriteLine("Event '{0}'.", calendarEvent.Subject);
 }
-```
-```javascript
+    ```
+    ```javascript
 outlookClient.me.events.getEvents().fetch().then(function (result) {
     result.currentPage.forEach(function (event) {
 console.log('Event "' + event.subject + '"')
@@ -75,5 +75,5 @@ console.log('Event "' + event.subject + '"')
 }, function(error) {
     console.log(error);
 });
-```
+    ```
 ```
