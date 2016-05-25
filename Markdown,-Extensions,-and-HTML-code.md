@@ -100,13 +100,8 @@ See the following example.
 ````
 
 The preceding blockquote markdown text will render as:
-> [!div class="tabbedCodeSnippets" data-resources="OutlookServices.Calendar"]
-> ```cs
-> <cs code text>
-> ```
-> ```javascript
-> <js code text>
-> ```
+
+![Section Definition](http://msdnuvstore.blob.core.windows.net/public/sectiondef.PNG)
 
 ## Code snippets
 See [Code snippets page](codesnippets.md).
