@@ -6,11 +6,7 @@ Example
 Click on Contribute to this topic link to see the content in MD:
 
 
-## 1. Internal code snippets
-
-`To be documented.`
-
-## 2. External code snippets
+## External code snippets
 
 You can reference code snippets stored in your repo by using the code language specified. The content of specified code path will be expanded and included in your file.
 
@@ -28,7 +24,7 @@ Syntax:
     * __`?`__: _`?start={startlinenumber}&end={endlinenumber}`_ (line range) or _`?{name}={tagname}`_ (tag name)
 * __`<title>`__ can be omitted.
 
-#### Code Snippet Sample
+### Code Snippet Sample
 ```md
 [!code-csharp[Main](Program.cs)]
 
@@ -39,7 +35,7 @@ Syntax:
 [!code-javascript[Main](../jquery.js?name=testsnippet)]
 ```
 
-#### Tag Name Representation in Code Snippet Source File
+### Tag Name Representation in Code Snippet Source File
 DFM currently only supports following __`<language>`__ values to be able to retrieve by tag name:
 * C#: cs, csharp
 * VB: vb, vbnet
@@ -50,7 +46,7 @@ DFM currently only supports following __`<language>`__ values to be able to retr
 * SQL: sql
 * Javascript: javascript 
 
-##3. Tabbed code snippets
+# Tabbed code snippets
 This works for both inline and external code snippets. You can have multiple samples grouped together so the user can see them in different tabs. 
 
 Example:
