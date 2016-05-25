@@ -39,3 +39,173 @@ The file path can be either an absolute file path or a relative file path.
 ```
 ...Other inline content... [!include[<title>](<filepath>)]
 ```
+
+### Block
+Block file inclusion must be in a single line and with no prefix characters before the start `[`. Content inside the included file will be transformed using DFM syntax.
+
+```md
+[!include[<title>](<filepath>)]
+```
+### Images
+The syntax to include an image is `![[name]]({folderPath})` Example: `![Introduction](..\images\Introduction.png)`
+
+## Notes: Note, Warning, Tip, Important, Caution
+Use specific syntax inside a block quote to indicate that the content following is a Note.
+
+```
+> [!NOTE]
+> This is a NOTE
+
+> [!WARNING]
+> This is a WARNING
+
+> [!TIP]
+> This is a TIP
+
+> [!IMPORTANT]
+> This is IMPORTANT
+
+```
+
+And it will render like:
+
+> [!NOTE]
+> This is a NOTE
+
+> [!WARNING]
+> This is a WARNING
+
+> [!TIP]
+> This is a TIP
+
+> [!IMPORTANT]
+> This is IMPORTANT
+
+## Anchor links
+Anchor links allow you to go to a section of a specific topic. 
+
+Use the following syntax for the header you would like to link to:
+
+`## <a id="AnchorText"> </a> Header text`
+
+And the following for the link to it:
+
+`Go to [text](#AnchorText)`
+
+Example:
+Go to [top](#Top)
+
+## Section definition
+A user may need to define a section. This is mostly used for code tables.
+See the following example.
+
+````
+> [!div class="tabbedCodeSnippets" data-resources="OutlookServices.Calendar"]
+> ```cs
+> <cs code text>
+> ```
+> ```javascript
+> <js code text>
+> ```
+````
+
+The preceding blockquote markdown text will render as:
+> [!div class="tabbedCodeSnippets" data-resources="OutlookServices.Calendar"]
+> ```cs
+> <cs code text>
+> ```
+> ```javascript
+> <js code text>
+> ```
+
+## Code snippets
+See [Code snippets page](codesnippets.md).
+
+## Metadata
+See [Metadata page](metadata.md).
+
+## Selector
+Selector can be used when partner would like to connect different pages for the same topic and allow user to switch between those topics. 
+> [!NOTE]
+> This extension works different between docs.microsoft.com and MSDN 
+
+### Single Selector
+```
+> [!div class="op_single_selector"]
+- [Universal Windows](../articles/notification-hubs-windows-store-dotnet-get-started/)
+- [Windows Phone](../articles/notification-hubs-windows-phone-get-started/)
+- [iOS](../articles/notification-hubs-ios-get-started/)
+- [Android](../articles/notification-hubs-android-get-started/)
+- [Kindle](../articles/notification-hubs-kindle-get-started/)
+- [Baidu](../articles/notification-hubs-baidu-get-started/)
+- [Xamarin.iOS](../articles/partner-xamarin-notification-hubs-ios-get-started/)
+- [Xamarin.Android](../articles/partner-xamarin-notification-hubs-android-get-started/)
+```
+And it will render like
+> [!div class="op_single_selector"]
+- [Universal Windows](../index.md)
+- [Windows Phone](../index.md)
+- [iOS](../index.md)
+- [Android](../index.md)
+- [Kindle](../index.md)
+- [Baidu](../index.md)
+- [Xamarin.iOS](../index.md)
+- [Xamarin.Android](../index.md)
+
+### Multi Selector
+```
+> [!div class="op_multi_selector" title1="Platform" title2="Backend"]
+- [(iOS | .NET)](./mobile-services-dotnet-backend-ios-get-started-push.md)
+- [(iOS | JavaScript)](./mobile-services-javascript-backend-ios-get-started-push.md)
+- [(Windows universal C# | .NET)](./mobile-services-dotnet-backend-windows-universal-dotnet-get-started-push.md)
+- [(Windows universal C# | Javascript)](./mobile-services-javascript-backend-windows-universal-dotnet-get-started-push.md)
+- [(Windows Phone | .NET)](./mobile-services-dotnet-backend-windows-phone-get-started-push.md)
+- [(Windows Phone | Javascript)](./mobile-services-javascript-backend-windows-phone-get-started-push.md)
+- [(Android | .NET)](./mobile-services-dotnet-backend-android-get-started-push.md)
+- [(Android | Javascript)](./mobile-services-javascript-backend-android-get-started-push.md)
+- [(Xamarin iOS | Javascript)](./partner-xamarin-mobile-services-ios-get-started-push.md)
+- [(Xamarin Android | Javascript)](./partner-xamarin-mobile-services-android-get-started-push.md)
+```
+And it will render like 
+> [!div class="op_multi_selector" title1="Platform" title2="Backend"]
+- [(iOS | .NET)](../index.md)
+- [(iOS | JavaScript)](../index.md)
+- [(Windows universal C# | .NET)](../index.md)
+- [(Windows universal C# | Javascript)](../index.md)
+- [(Windows Phone | .NET)](../index.md)
+- [(Windows Phone | Javascript)](../index.md)
+- [(Android | .NET)](../index.md)
+- [(Android | Javascript)](../index.md)
+- [(Xamarin iOS | Javascript)](../index.md)
+- [(Xamarin Android | Javascript)](../index.md)
+
+# HTML whitelist
+
+You can embed HTML code into your content, as long as it is within the GitHub WhiteLlist. **We also enable iframe element for video embedding even though it is not in the GFM whitelist**. HTML rendered by the various markup language processors gets passed through an [HTML sanitization filter](https://github.com/jch/html-pipeline/blob/master/lib/html/pipeline/sanitization_filter.rb) for security reasons. HTML elements not in the whitelist are removed. HTML attributes not in the whitelist are removed from the preserved elements.
+
+The following HTML elements, organized by category, are whitelisted:
+
+Type  |Elements  
+---------|---------
+Headings     |  h1, h2, h3, h4, h5, h6    
+Prose     |  p, div, blockquote       
+Formatted     |   pre      
+Inline     |     b, i, strong, em, tt, code, ins, del, sup, sub, kbd, samp, q, var    
+Lists     |   ol, ul, li, dl, dt, dd      
+Tables     | table, thead, tbody, tfoot, tr, td, th        
+Breaks     |   br, hr      
+Ruby (East Asian)     |   ruby, rt, rp      
+Video (not in GFM whitelist)    |  iframe
+Comments | Comments
+
+The following attributes, organized by element, are whitelisted:
+
+Element  |Attributes  
+---------|---------
+a     |      href (http://, https://, mailto://, github-windows://, and github-mac:// URI schemes and relative paths only)   
+iframe |  src, allowFullScreen, frameBorder, scrolling
+img     |     src (http:// and https:// URI schemes and relative paths only)    
+div     |     itemscope, itemtype    
+All     |     abbr, accept, accept-charset, accesskey, action, align, alt, axis, border, cellpadding, cellspacing, char, charoff, charset, checked, cite, clear, cols, colspan, color, compact, coords, datetime, dir, disabled, enctype, for, frame, headers, height, hreflang, hspace, ismap, label, lang, longdesc, maxlength, media, method, multiple, name, nohref, noshade, nowrap, prompt, readonly, rel, rev, rows, rowspan, rules, scope, selected, shape, size, span, start, summary, tabindex, target, title, type, usemap, valign, value, vspace, width, itemprop    
+
+Note that the id attribute is not whitelisted.
