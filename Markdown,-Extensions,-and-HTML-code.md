@@ -69,17 +69,7 @@ Use specific syntax inside a block quote to indicate that the content following 
 
 And it will render like:
 
-> [!NOTE]
-> This is a NOTE
-
-> [!WARNING]
-> This is a WARNING
-
-> [!TIP]
-> This is a TIP
-
-> [!IMPORTANT]
-> This is IMPORTANT
+![Markdown Notes](http://msdnuvstore.blob.core.windows.net/public/notes.PNG)
 
 ## Anchor links
 Anchor links allow you to go to a section of a specific topic. 
