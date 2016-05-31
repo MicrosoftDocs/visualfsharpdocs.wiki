@@ -8,4 +8,4 @@ This topic will contain information you need to know when authoring content in o
 6. When referencing other MSDN documents through links, always use **HTTPS** and **culture-agnostic** versions of the links. For example, `http://msdn.microsoft.com/en-us/library/ms191455` becomes `https://msdn.microsoft.com/library/ms191455`.
 7. All assets (e.g. images, code snippets) should be hosted within the repo. Any external, non-Microsoft content included in any doc will result in a rejected PR.
 8. We do not allow inclusion of content without proper permission from the original author. Same applies to content that is under a more restrictive license than the docs. This means that even if, for example, an image artist allows the use of a diagram, but the license is more restrictive than the content of the page, you can't add that image within the doc.
-9. Short code samples can be included inline. Larger code samples need to references from a code file.
+9. Short code samples can be included inline. Larger code samples need to referenced from a code file.
