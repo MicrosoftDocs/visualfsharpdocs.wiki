@@ -10,3 +10,4 @@ This topic will contain information you need to know when authoring content in o
 8. We do not allow inclusion of content without proper permission from the original author. Same applies to content that is under a more restrictive license than the docs. This means that even if, for example, an image artist allows the use of a diagram, but the license is more restrictive than the content of the page, you can't add that image within the doc.
 9. Short code samples can be included inline. Larger code samples need to referenced from a code file. Refer to the [Code Snippets](https://github.com/Microsoft/visualfsharpdocs/wiki/Code-Snippets) page for details.
 10. You should never change the structure of the Table of Contents (TOC). Doing so without prior approval and discussion will result in a rejected PR.
+11. All topics created and edited should be in English, unless you are operating in a localized repo.
